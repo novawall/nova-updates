@@ -26,7 +26,7 @@ Fahr mit der Maus an die Notch, und sie klappt zum Player auf. Das geht mit Appl
 
 ## Novawall: Hintergründe mit Tiefe
 
-Die Uhr steht hinter dem Gipfel statt davor. Schrift, Größe und Glas stellst du selbst ein. 15 Hintergründe sind dabei, eigene Bilder kannst du dazulegen.
+Die Uhr steht hinter dem Gipfel statt davor. Schrift, Größe und Glas stellst du selbst ein. 41 Hintergründe sind dabei, eigene Bilder kannst du dazulegen.
 
 <img src="bilder/novawall.png" width="880" alt="Novawall mit den Einstellungen für die Uhr auf dem Sperrbildschirm">
 
