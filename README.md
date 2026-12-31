@@ -18,6 +18,12 @@ Die Notch deines Macs wird zum Player.<br>Dein Sperrbildschirm bekommt eine Uhr 
 
 <br>
 
+## Neu: Nova zählt ins neue Jahr
+
+An Silvester läuft der Countdown in der Notch und auf dem Sperrbildschirm. Die letzten zehn Sekunden schreiben goldene Funken groß über deinen Schreibtisch, und um Mitternacht beginnt das Feuerwerk. Dafür brauchst du mindestens Version 0.35.
+
+<img src="bilder/neujahr.png" width="880" alt="Feuerwerk über einem Berg, davor steht 2027 in goldenen Funken">
+
 ## Die Notch spielt mit
 
 Fahr mit der Maus an die Notch, und sie klappt zum Player auf. Das geht mit Apple Music und Spotify. Auf Monitoren ohne Notch erscheint dafür eine kleine Insel. Dateien kannst du kurz hineinlegen und später wieder herausziehen.
